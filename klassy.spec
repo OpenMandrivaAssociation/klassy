@@ -1,5 +1,5 @@
 Name:		klassy
-Version:	6.4.breeze6.4.0
+Version:	6.5.3
 Release:	1
 Source0:	https://github.com/paulmcauley/klassy/archive/%{version}/%{name}-%{version}.tar.gz
 Summary:	Highly customizable theming for the KDE Plasma desktop
