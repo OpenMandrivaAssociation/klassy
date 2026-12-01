@@ -1,7 +1,7 @@
 Name:		klassy
-Version:	6.5.3
+Version:	6.7.3
 Release:	1
-Source0:	https://github.com/paulmcauley/klassy/archive/%{version}/%{name}-%{version}.tar.gz
+Source0:	https://github.com/paulmcauley/klassy/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary:	Highly customizable theming for the KDE Plasma desktop
 URL:		https://github.com/paulmcauley/klassy
 License:	GPL-2.0-or-later
