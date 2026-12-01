@@ -45,12 +45,12 @@ BuildRequires:  cmake(Qt6Widgets)
 BuildRequires:  cmake(Qt6Xml)
 BuildRequires:  cmake(Qt6QmlCore)
 BuildRequires:  cmake(Qt6QmlNetwork)
-BuildRequires:  cmake(Qt6ExamplesAssetDownloaderPrivate)
-BuildRequires:  pkgconfig(Qt6QmlAssetDownloader)
 BuildRequires:  qt6-qtbase-theme-gtk3
 
 %description
-Highly customizable theming for the KDE Plasma desktop. Install, and enable in System Settings -> Appearance -> Global Themes (or individually in Window Decorations, Application Style and Icons).
+Highly customizable theming for the KDE Plasma desktop.
+Enable it in System Settings, under Appearance, as a global
+theme or for window decorations, application style, and icons.
 
 %prep
 %autosetup -p1
@@ -72,9 +72,13 @@ Highly customizable theming for the KDE Plasma desktop. Install, and enable in S
 %{_iconsdir}/klassy
 %{_iconsdir}/hicolor/scalable/apps/klassy-settings.svgz
 %{_datadir}/kstyle/themes/%{name}.themerc
-%{_datadir}/plasma/desktoptheme/klassy
+%{_datadir}/plasma/desktoptheme/klassy-light
+%{_datadir}/plasma/desktoptheme/klassy-dark
 %{_datadir}/plasma/layout-templates/*
 %{_datadir}/plasma/look-and-feel/*
 %{_datadir}/applications/kcm_klassydecoration.desktop
 %{_datadir}/applications/klassy*
 %{_datadir}/color-schemes/Klassy*
+%{_datadir}/color-schemes/Opal*
+%{_datadir}/config.kcfg/klassy*
+%{_datadir}/locale/*/LC_MESSAGES/klassy*
